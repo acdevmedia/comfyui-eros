@@ -1,5 +1,9 @@
 # 10Eros v1.5 for ComfyUI on Runpod
 
+![10Eros v1.5 for ComfyUI on Runpod](docs/banner.png)
+
+**[Deploy on Runpod](https://console.runpod.io/deploy?template=qwyiuof0yk)** · New to Runpod? Start with the [short guide](docs/runpod-readme.md).
+
 [![Runpod](https://api.runpod.io/badge/acdevmedia/comfyui-eros)](https://console.runpod.io/hub/listing/acdevmedia/comfyui-eros)
 
 Generate video with audio from text, images, first/last frames, or an image and soundtrack. This bundle uses [TenStrip’s latest 10Eros v1.5](https://huggingface.co/TenStrip/LTX2.3-10Eros) and its recommended [DMD hybrid-v2 adapter](https://huggingface.co/TenStrip/LTX2.3_DMD_Lora).
